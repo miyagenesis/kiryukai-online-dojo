@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>利用規約 / Terms of Service</title>
+<style>
+  :root {
+    --ink: #1c1a17;
+    --ink-soft: #5b564c;
+    --ink-faint: #948c7c;
+    --paper: #f6f1e7;
+    --paper-raised: #fbf8f2;
+    --paper-sunken: #ece4d3;
+    --rule: rgba(28, 26, 23, 0.14);
+    --rule-strong: rgba(28, 26, 23, 0.28);
+    --red: #ab3b30;
+    --red-soft: rgba(171, 59, 48, 0.1);
+    --red-soft-strong: rgba(171, 59, 48, 0.18);
+    --indigo: #33455e;
+    --indigo-soft: rgba(51, 69, 94, 0.1);
+    --gold: #a9822f;
+    --gold-soft: rgba(169, 130, 47, 0.14);
+    --shadow: 0 1px 2px rgba(28,26,23,0.06), 0 8px 24px -12px rgba(28,26,23,0.18);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+      --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+      --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+      --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+      --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+      --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+    --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+    --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+    --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+    --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+    --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+    font-feature-settings: "palt";
+  }
+  ::selection { background: var(--red-soft-strong); }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 4.5rem 1.75rem 7rem; }
+
+  .eyebrow {
+    display: flex; align-items: center; gap: 0.7rem;
+    font-size: 0.78rem; letter-spacing: 0.14em; color: var(--red); font-weight: 700;
+    margin-bottom: 1.4rem;
+  }
+  .eyebrow::before { content: ""; width: 1.6rem; height: 1px; background: var(--red); display: inline-block; }
+
+  h1.title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 800;
+    font-size: clamp(1.7rem, 4vw, 2.2rem);
+    line-height: 1.4;
+    margin: 0 0 0.8rem;
+    text-wrap: balance;
+  }
+  .lead { color: var(--ink-soft); font-size: 0.95rem; max-width: 34rem; margin: 0.6rem 0 0; }
+  .meta-row {
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem;
+    margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    font-size: 0.82rem; color: var(--ink-faint);
+  }
+  .meta-row b { color: var(--ink-soft); font-weight: 700; }
+
+  .preface {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1.5rem 1.8rem;
+    margin: 3rem 0 3.5rem;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    box-shadow: var(--shadow);
+  }
+
+  article.clause { margin-bottom: 2.6rem; }
+  article.clause h2 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin: 0 0 0.9rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  article.clause h2 .num { color: var(--red); font-size: 0.85rem; font-weight: 700; flex-shrink: 0; }
+  article.clause p { margin: 0.7rem 0; font-size: 0.92rem; color: var(--ink-soft); }
+  article.clause ol.items, article.clause ul.items {
+    margin: 0.8rem 0; padding-left: 1.3rem; display: grid; gap: 0.5rem;
+  }
+  article.clause ol.items li, article.clause ul.items li { font-size: 0.9rem; color: var(--ink-soft); }
+
+  .highlight {
+    background: var(--red-soft);
+    border-left: 3px solid var(--red);
+    border-radius: 0 4px 4px 0;
+    padding: 1.1rem 1.4rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .highlight b { color: var(--red); }
+
+  .sign-block {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule-strong);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  .sign-block .org { font-family: "Shippori Mincho", serif; font-weight: 700; font-size: 1rem; color: var(--ink); margin-top: 0.6rem; }
+
+  footer.sign { margin-top: 3rem; font-size: 0.78rem; color: var(--ink-faint); text-align: right; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 3rem 1.2rem 4rem; }
+  }
+
+  .draft{background:var(--gold-soft);border:1px solid var(--gold);border-left:4px solid var(--gold);padding:1rem 1.3rem;margin:2rem 0 0;font-size:.88rem;color:var(--ink)}
+  .ph{background:var(--red-soft-strong);color:var(--red);font-weight:700;padding:0 .25em;border-radius:3px}
+  .ph.D{background:var(--gold-soft);color:var(--gold)}.ph.C{background:var(--indigo-soft);color:var(--indigo)}
+  nav.legal{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.82rem;margin-bottom:1.6rem}
+  nav.legal a{color:var(--indigo)}.langsw{margin-left:auto}.langsw button{font:inherit;font-size:.8rem;border:1px solid var(--rule-strong);background:var(--paper-raised);color:var(--ink);padding:.15rem .7rem;cursor:pointer}
+  .langsw button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+  table.tk{width:100%;border-collapse:collapse;font-size:.88rem;margin:1rem 0}
+  table.tk th,table.tk td{border:1px solid var(--rule-strong);padding:.7rem .9rem;text-align:left;vertical-align:top;color:var(--ink-soft)}
+  table.tk th{width:30%;background:var(--paper-sunken);color:var(--ink)}
+  body[data-lang=ja] [lang=en]{display:none}body[data-lang=en] [lang=ja]{display:none}
+  .opt{border:1px dashed var(--rule-strong);padding:.8rem 1.1rem;margin:.8rem 0;font-size:.88rem}
+</style>
+</head><body data-lang="ja"><div class="wrap">
+<section lang="ja">
+<nav class="legal"><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="refund.html">返金・解約ポリシー</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="true">日本語</button> <button type="button" onclick="L('en')" aria-pressed="false">English</button></span></nav>
+<div class="eyebrow">法務ページ（下書き）</div><h1 class="title">利用規約</h1>
+<div class="draft"><b>下書き・公開前に税理士／弁護士の確認が必要です。</b>この文書は雛形であり、法的助言ではありません。<span class="ph F">［要記入］</span>は事実の記入、<span class="ph D">［要決定］</span>はオーナーの決定、<span class="ph C">［要確認］</span>は専門家の確認が必要な箇所です。すべて解消するまで公開しないでください。</div>
+<p>制定日：<span class="ph F">［要記入：制定日・施行日］</span>　／　運営：社会福祉法人 亀龍会（以下「当会」）　／　サイト：<span class="ph F">［要記入：サイトURL（本番ドメイン）］</span></p><article class="clause"><h2><span class="num">第1条</span>適用</h2><p>本規約は、当会が提供するオンライン空手道場「亀龍会オンライン道場」（以下「本サービス」）の利用条件を定めるものです。会員登録または利用をもって本規約に同意したものとみなします。プライバシーポリシー、特定商取引法に基づく表記、返金・解約ポリシーは本規約の一部です。</p></article><article class="clause"><h2><span class="num">第2条</span>定義</h2><ol class="items"><li>「会員」とは、本規約に同意し、メールアドレスで登録した個人をいいます。</li><li>「本コンテンツ」とは、ライブ配信、アーカイブ動画、教材、指導者のコメントその他本サービスで提供される一切の映像・音声・文書をいいます。</li><li>「提出動画」とは、会員が昇級審査等のために本サービスへアップロードした動画をいいます。</li></ol></article><article class="clause"><h2><span class="num">第3条</span>年齢・未成年者</h2><ol class="items"><li>利用できる年齢：<span class="ph D">［要決定：年齢要件（例：13歳未満不可／18歳未満は保護者同意）］</span></li><li>未成年者は、親権者等の同意を得て登録・利用するものとします。保護者の同意の取得方法：<span class="ph D">［要決定：未成年の保護者同意の取得方法（登録時チェックのみか、書面か）］</span></li><li>未成年者の契約に関する扱い：<span class="ph C">［要確認：未成年者の契約・保護者同意の有効性］</span></li></ol></article><article class="clause"><h2><span class="num">第4条</span>会員登録・ログイン</h2><ol class="items"><li>会員は、メールアドレスに送信されるログイン用リンク（マジックリンク）でログインします。パスワードは設定しません。リンクは一度限り・短時間のみ有効です。</li><li>登録情報は正確かつ最新に保ってください。アカウントの共有・譲渡・貸与は禁止します。</li><li>メールの受信管理（迷惑メール設定を含む）は会員の責任とします。</li></ol></article><article class="clause"><h2><span class="num">第5条</span>料金・支払い・自動更新</h2><ol class="items"><li>料金は月額の定額制です（米ドル）。現在のたたき台：Basic USD 29／Standard USD 49／Premium USD 99。最終価格：<span class="ph D">［要決定：最終価格（現状たたき台：USD 29 / 49 / 99、月額）］</span></li><li>支払いはStripeを通じたクレジットカード等で行います。当会は完全なカード番号を保持しません。利用可能な支払方法：<span class="ph D">［要決定：利用可能な支払方法（クレジット／デビットのブランド、Apple Pay等）］</span></li><li>契約は毎月自動更新され、解約手続をするまで継続します。更新日の基準：<span class="ph D">［要決定：更新日の基準（申込日／毎月1日）］</span></li><li>税・VATの扱い：<span class="ph D">［要決定：税・VAT・消費税の扱い（税込表示か、海外会員への課税）］</span></li><li>支払いに失敗した場合、一定の猶予期間のあと、有料機能の利用を停止することがあります。猶予期間：<span class="ph D">［要決定：支払い失敗時の猶予（現状コード：3日）］</span></li><li>無料体験・割引：<span class="ph D">［要決定：無料体験・初月割引の有無］</span></li><li>料金の変更は、事前に会員へ通知し、次回更新から適用します。</li><li>上記の契約・決済構成の適否：<span class="ph C">［要確認：Stripe契約名義・米ドル受取・海外カード決済が可能か（運営主体の適格性）］</span>／<span class="ph C">［要確認：当会の定款上、本サービスの有償提供（収益事業か否か）・税務上の扱い］</span></li></ol></article><article class="clause"><h2><span class="num">第6条</span>解約・返金</h2><p>解約・返金は「返金・解約ポリシー」に定めます。会員は、いつでも会員画面（Stripeのカスタマーポータル）から解約できます。返金ルール：<span class="ph D">［要決定：返金ルール全般（原則返金なし／例外の範囲）］</span>（<span class="ph C">［要確認：解約・返金ルールの適法性（消費者契約法・特定商取引法の解約関連規定）］</span>）</p></article><article class="clause"><h2><span class="num">第7条</span>退会とデータの削除</h2><ol class="items"><li>会員は、会員画面から退会（アカウント削除）できます。退会すると、当会のデータベースにある個人データを削除し、保存中の提出動画を削除し、有料プランの定期課金を解約します。</li><li>決済に関する記録は、Stripeが法令等に基づき一定期間保持する場合があります。詳細はプライバシーポリシーをご覧ください。</li><li>削除請求の窓口と期限：プライバシーポリシー参照（期限：<span class="ph D">［要決定：削除請求への対応期限（例：30日以内）］</span>）。</li></ol></article><article class="clause"><h2><span class="num">第8条</span>ライブ配信・アーカイブ</h2><ol class="items"><li>ライブ配信は週1回を予定し、参加は最大50人程度を想定します。予定は変更・中止されることがあります。</li><li>配信はYouTubeの限定公開機能で行います。アーカイブはライブ終了後に自動で登録され、公開開始から約6か月（180日）で自動的に非表示（または非公開）となります。</li><li>限定公開のリンクは第三者に共有され得る技術的性質があります。会員はリンクを他者に共有してはなりません。</li><li>YouTubeの利用規約等の適合性：<span class="ph C">［要確認：YouTube（Google）の利用規約・限定公開動画の取扱い上の問題の有無］</span></li></ol></article><article class="clause"><h2><span class="num">第9条</span>提出動画</h2><ol class="items"><li>提出動画は、昇級審査・指導のために指導者が閲覧します。保存期間はアップロードから6か月（180日）で、その後自動的に削除されます。</li><li>上限サイズ・長さ：<span class="ph D">［要決定：提出動画の上限サイズ・長さ（現状コード：動画500MB・画像5MB）］</span></li><li>会員は、提出動画について必要な権利を有し、第三者（映り込む人物等）の権利を侵害しないことを保証します。他の人物が映る場合は、その人（未成年者は保護者）の同意を得てください。</li><li>会員は、当会に対し、審査・指導・本サービスの運営に必要な範囲に限り、提出動画を閲覧・保存・処理する権利を許諾します。宣伝等に使用する場合は別途会員の同意を得ます。範囲の確認：<span class="ph C">［要確認：提出動画の著作権・肖像・利用許諾の範囲（指導目的に限る旨で足りるか）］</span></li></ol></article><article class="clause"><h2><span class="num">第10条</span>禁止事項</h2><p>会員は次の行為をしてはなりません。</p><ol class="items"><li>本コンテンツを録画・録音・スクリーンショット・複製・転載し、または会員本人（および同居家族）以外に提供・公開する行為</li><li>限定公開リンクやログイン用リンクの共有、アカウントの共有</li><li>指導者・他の会員その他第三者への誹謗中傷、迷惑行為</li><li>本サービスの運営を妨げ、不正アクセスや過度な負荷を与える行為</li><li>法令・公序良俗に違反する行為、虚偽の情報の登録・提出</li><li>その他、当会が不適当と判断する行為</li></ol></article><article class="clause"><h2><span class="num">第11条</span>知的財産権</h2><p>本コンテンツの権利は当会または正当な権利者に帰属します。会員には、個人の学習目的で閲覧する非独占的な利用権のみを許諾します。</p></article><article class="clause"><h2><span class="num">第12条</span>会員資格の停止・解除</h2><p>会員が本規約に違反した場合、当会は、利用の停止または会員資格の解除を行うことがあります。この場合の返金の扱いは返金・解約ポリシーによります。</p></article><article class="clause"><h2><span class="num">第13条</span>本サービスの変更・中断</h2><p>当会は、保守、障害、外部サービス（Cloudflare、Stripe、Resend、YouTube等）の停止その他の事由により、本サービスの全部または一部を変更・中断・終了することがあります。重要な変更は事前に周知するよう努めます。</p></article><article class="clause"><h2><span class="num">第14条</span>免責・損害賠償</h2><ol class="items"><li>空手の稽古には身体的な危険が伴います。会員は自己の健康状態と安全に責任を持ち、必要に応じて医師に相談のうえ、安全な場所で行ってください。</li><li>当会は、当会の故意または重過失による場合を除き、通信環境や外部サービスの障害等に起因する損害について責任を負いません。</li><li>会員が本規約に違反して当会に損害を与えた場合、当会は実損害の賠償を求めることがあります。（既存デモ版にあった違約金的な定めは、適法性が未確認のため入れていません）。条項の適法性：<span class="ph C">［要確認：損害賠償・違約金・免責条項が消費者契約法に抵触しないか］</span></li></ol></article><article class="clause"><h2><span class="num">第15条</span>規約の変更</h2><p>当会は、必要に応じて本規約を変更できます。変更後の規約は、本サイトに掲載した時点（重要な変更は事前の通知後）から効力を生じます。</p></article><article class="clause"><h2><span class="num">第16条</span>準拠法・管轄</h2><p>準拠法：<span class="ph D">［要決定：準拠法］</span>。管轄裁判所：<span class="ph D">［要決定：管轄裁判所（例：当会所在地の地方裁判所）］</span></p></article><article class="clause"><h2><span class="num">第17条</span>運営者・連絡先</h2><p>社会福祉法人 亀龍会／所在地：<span class="ph F">［要記入：所在地（郵便番号・住所）］</span>／代表者：<span class="ph F">［要記入：代表者名（理事長等）］</span>／連絡先：<span class="ph F">［要記入：問い合わせ用メールアドレス］</span></p></article>
+<footer class="sign">下書き v0 ／ 運営：社会福祉法人 亀龍会</footer></section>
+<section lang="en">
+<nav class="legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="tokushoho.html">Commercial Disclosure (Japan)</a><a href="refund.html">Refund & Cancellation</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="false">日本語</button> <button type="button" onclick="L('en')" aria-pressed="true">English</button></span></nav>
+<div class="eyebrow">Legal page (DRAFT)</div><h1 class="title">Terms of Service</h1>
+<div class="draft"><b>DRAFT: review by a tax accountant / attorney is required before publication.</b> This is a template, not legal advice. <span class="ph F">[FILL]</span> = facts to be entered, <span class="ph D">[DECIDE]</span> = owner decision, <span class="ph C">[VERIFY]</span> = professional review needed. Do not publish until all are resolved.</div>
+<p>Effective: <span class="ph F">[FILL: Enactment / effective date]</span> / Operator: Kiryukai, a social welfare corporation (&ldquo;we&rdquo;) / Site: <span class="ph F">[FILL: Site URL (production domain)]</span></p><article class="clause"><h2><span class="num">Art. 1</span>Scope</h2><p>These Terms govern use of the online karate dojo &ldquo;Kiryukai Online Dojo&rdquo; (the &ldquo;Service&rdquo;). By registering or using the Service you agree to them. The Privacy Policy, the Commercial Disclosure and the Refund &amp; Cancellation Policy form part of these Terms.</p></article><article class="clause"><h2><span class="num">Art. 2</span>Definitions</h2><ol class="items"><li>&ldquo;Member&rdquo; means an individual who agreed to these Terms and registered with an email address.</li><li>&ldquo;Content&rdquo; means live streams, archived videos, materials, instructor comments and all other video, audio and documents provided in the Service.</li><li>&ldquo;Submitted Video&rdquo; means a video a Member uploads for belt examinations or similar purposes.</li></ol></article><article class="clause"><h2><span class="num">Art. 3</span>Age and minors</h2><ol class="items"><li>Age requirement: <span class="ph D">[DECIDE: Age requirement (e.g. under 13 not allowed; under 18 needs guardian consent)]</span></li><li>Minors must register and use the Service with the consent of a parent or legal guardian. How guardian consent is obtained: <span class="ph D">[DECIDE: How guardian consent is collected (checkbox only or written)]</span></li><li>Treatment of contracts with minors: <span class="ph C">[VERIFY: Validity of contracts with minors and guardian consent]</span></li></ol></article><article class="clause"><h2><span class="num">Art. 4</span>Registration and login</h2><ol class="items"><li>Members log in with a one-time link (magic link) sent to their email address. No password is set. The link works once and for a short time only.</li><li>Keep your information accurate. Sharing, transferring or lending an account is prohibited.</li><li>Managing email reception (including spam filters) is the Member&rsquo;s responsibility.</li></ol></article><article class="clause"><h2><span class="num">Art. 5</span>Fees, payment and auto-renewal</h2><ol class="items"><li>Fees are a fixed monthly amount in US dollars. Current draft: Basic USD 29 / Standard USD 49 / Premium USD 99. Final prices: <span class="ph D">[DECIDE: Final prices (current draft: USD 29 / 49 / 99 per month)]</span></li><li>Payment is made by card or other methods through Stripe. We do not store full card numbers. Accepted methods: <span class="ph D">[DECIDE: Accepted payment methods (card brands, wallets, etc.)]</span></li><li>The subscription renews automatically every month until cancelled. Renewal date basis: <span class="ph D">[DECIDE: Renewal date basis (signup date / 1st of month)]</span></li><li>Taxes / VAT: <span class="ph D">[DECIDE: Tax / VAT / consumption tax handling (tax-inclusive display, tax on overseas members)]</span></li><li>If a payment fails, paid features may be suspended after a grace period. Grace period: <span class="ph D">[DECIDE: Grace period after failed payment (current code: 3 days)]</span></li><li>Free trial / discounts: <span class="ph D">[DECIDE: Whether a free trial or first-month discount is offered]</span></li><li>Price changes are notified in advance and apply from the next renewal.</li><li>Suitability of this contract and payment setup: <span class="ph C">[VERIFY: Stripe contracting entity, USD payouts and overseas card payments for this operator]</span> / <span class="ph C">[VERIFY: Whether paid provision of this service fits the operator’s articles of incorporation, and its tax treatment]</span></li></ol></article><article class="clause"><h2><span class="num">Art. 6</span>Cancellation and refunds</h2><p>Cancellation and refunds are set out in the Refund &amp; Cancellation Policy. Members may cancel at any time from the member page (Stripe Customer Portal). Refund rule: <span class="ph D">[DECIDE: Overall refund rule (no refunds in principle / scope of exceptions)]</span> (<span class="ph C">[VERIFY: Legality of cancellation/refund rules]</span>)</p></article><article class="clause"><h2><span class="num">Art. 7</span>Account deletion and data erasure</h2><ol class="items"><li>Members can delete their account from the member page. On deletion we erase personal data in our database, delete stored Submitted Videos and cancel any recurring paid subscription.</li><li>Stripe may retain payment records for a period required by law and its own policies. See the Privacy Policy.</li><li>Deletion-request contact and deadline: see the Privacy Policy (deadline: <span class="ph D">[DECIDE: Response deadline for deletion requests (e.g. within 30 days)]</span>).</li></ol></article><article class="clause"><h2><span class="num">Art. 8</span>Live streams and archives</h2><ol class="items"><li>Live classes are planned weekly for up to about 50 participants. Schedules may change or be cancelled.</li><li>Streams use YouTube unlisted videos. Archives are registered automatically after a live class and are hidden (or set private) automatically about 6 months (180 days) after release.</li><li>Unlisted links can technically be shared with third parties. Members must not share links.</li><li>Compatibility with YouTube terms: <span class="ph C">[VERIFY: Compatibility with YouTube / Google terms and handling of unlisted videos]</span></li></ol></article><article class="clause"><h2><span class="num">Art. 9</span>Submitted Videos</h2><ol class="items"><li>Instructors view Submitted Videos for examination and coaching. They are stored for 6 months (180 days) from upload and then deleted automatically.</li><li>Size / length limit: <span class="ph D">[DECIDE: Submitted video size / length limit (current code: video 500 MB, image 5 MB)]</span></li><li>You warrant that you hold the necessary rights in your Submitted Video and that it does not infringe third-party rights. If other people appear, obtain their consent (a guardian&rsquo;s for minors).</li><li>You grant us the right to view, store and process Submitted Videos only as needed for examination, coaching and operating the Service. Any promotional use requires separate consent. Scope check: <span class="ph C">[VERIFY: Copyright / likeness / licence scope for submitted videos (is “instruction purposes only” sufficient?)]</span></li></ol></article><article class="clause"><h2><span class="num">Art. 10</span>Prohibited conduct</h2><p>Members must not:</p><ol class="items"><li>record, copy, screenshot, repost or share Content with anyone other than the Member (and household members), or publish it</li><li>share unlisted links or login links, or share an account</li><li>defame or harass instructors, other Members or third parties</li><li>interfere with the Service, gain unauthorised access or impose excessive load</li><li>violate laws or public order, or register or submit false information</li><li>engage in other conduct we reasonably consider inappropriate</li></ol></article><article class="clause"><h2><span class="num">Art. 11</span>Intellectual property</h2><p>Rights in the Content belong to us or the rightful owners. Members receive only a non-exclusive right to view it for personal learning.</p></article><article class="clause"><h2><span class="num">Art. 12</span>Suspension and termination</h2><p>If a Member breaches these Terms we may suspend use or terminate membership. Refund treatment follows the Refund &amp; Cancellation Policy.</p></article><article class="clause"><h2><span class="num">Art. 13</span>Changes and interruptions</h2><p>We may change, interrupt or end all or part of the Service for maintenance, failures, or outages of external services (Cloudflare, Stripe, Resend, YouTube, etc.). We will try to give advance notice of important changes.</p></article><article class="clause"><h2><span class="num">Art. 14</span>Disclaimer and liability</h2><ol class="items"><li>Karate practice carries physical risk. Members are responsible for their own health and safety, should consult a doctor where appropriate and practice in a safe place.</li><li>Except in cases of our intent or gross negligence, we are not liable for damage caused by network problems or failures of external services.</li><li>If a Member damages us by breaching these Terms we may claim actual damages. (The penalty-like clause in the earlier demo version is omitted because its legality is unverified.) Legality of these clauses: <span class="ph C">[VERIFY: Whether damages, penalty and disclaimer clauses comply with the Consumer Contract Act]</span></li></ol></article><article class="clause"><h2><span class="num">Art. 15</span>Changes to the Terms</h2><p>We may amend these Terms. Amended Terms take effect when posted on the site (after advance notice for important changes).</p></article><article class="clause"><h2><span class="num">Art. 16</span>Governing law and jurisdiction</h2><p>Governing law: <span class="ph D">[DECIDE: Governing law]</span>. Jurisdiction: <span class="ph D">[DECIDE: Jurisdiction (e.g. district court at the operator’s location)]</span></p></article><article class="clause"><h2><span class="num">Art. 17</span>Operator and contact</h2><p>Kiryukai (social welfare corporation) / Address: <span class="ph F">[FILL: Address (postal code and street address)]</span> / Representative: <span class="ph F">[FILL: Name of representative]</span> / Contact: <span class="ph F">[FILL: Contact email address]</span></p></article>
+<footer class="sign">Draft v0 / Operator: Kiryukai (social welfare corporation)</footer></section>
+</div><script>function L(l){document.body.dataset.lang=l;document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(e){}}try{var s=localStorage.getItem("lang");if(s)L(s)}catch(e){}</script></body></html>

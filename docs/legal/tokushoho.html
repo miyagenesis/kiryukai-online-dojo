@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>特定商取引法に基づく表記 / Commercial Disclosure (Specified Commercial Transactions Act)</title>
+<style>
+  :root {
+    --ink: #1c1a17;
+    --ink-soft: #5b564c;
+    --ink-faint: #948c7c;
+    --paper: #f6f1e7;
+    --paper-raised: #fbf8f2;
+    --paper-sunken: #ece4d3;
+    --rule: rgba(28, 26, 23, 0.14);
+    --rule-strong: rgba(28, 26, 23, 0.28);
+    --red: #ab3b30;
+    --red-soft: rgba(171, 59, 48, 0.1);
+    --red-soft-strong: rgba(171, 59, 48, 0.18);
+    --indigo: #33455e;
+    --indigo-soft: rgba(51, 69, 94, 0.1);
+    --gold: #a9822f;
+    --gold-soft: rgba(169, 130, 47, 0.14);
+    --shadow: 0 1px 2px rgba(28,26,23,0.06), 0 8px 24px -12px rgba(28,26,23,0.18);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+      --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+      --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+      --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+      --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+      --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+    --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+    --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+    --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+    --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+    --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+    font-feature-settings: "palt";
+  }
+  ::selection { background: var(--red-soft-strong); }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 4.5rem 1.75rem 7rem; }
+
+  .eyebrow {
+    display: flex; align-items: center; gap: 0.7rem;
+    font-size: 0.78rem; letter-spacing: 0.14em; color: var(--red); font-weight: 700;
+    margin-bottom: 1.4rem;
+  }
+  .eyebrow::before { content: ""; width: 1.6rem; height: 1px; background: var(--red); display: inline-block; }
+
+  h1.title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 800;
+    font-size: clamp(1.7rem, 4vw, 2.2rem);
+    line-height: 1.4;
+    margin: 0 0 0.8rem;
+    text-wrap: balance;
+  }
+  .lead { color: var(--ink-soft); font-size: 0.95rem; max-width: 34rem; margin: 0.6rem 0 0; }
+  .meta-row {
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem;
+    margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    font-size: 0.82rem; color: var(--ink-faint);
+  }
+  .meta-row b { color: var(--ink-soft); font-weight: 700; }
+
+  .preface {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1.5rem 1.8rem;
+    margin: 3rem 0 3.5rem;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    box-shadow: var(--shadow);
+  }
+
+  article.clause { margin-bottom: 2.6rem; }
+  article.clause h2 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin: 0 0 0.9rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  article.clause h2 .num { color: var(--red); font-size: 0.85rem; font-weight: 700; flex-shrink: 0; }
+  article.clause p { margin: 0.7rem 0; font-size: 0.92rem; color: var(--ink-soft); }
+  article.clause ol.items, article.clause ul.items {
+    margin: 0.8rem 0; padding-left: 1.3rem; display: grid; gap: 0.5rem;
+  }
+  article.clause ol.items li, article.clause ul.items li { font-size: 0.9rem; color: var(--ink-soft); }
+
+  .highlight {
+    background: var(--red-soft);
+    border-left: 3px solid var(--red);
+    border-radius: 0 4px 4px 0;
+    padding: 1.1rem 1.4rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .highlight b { color: var(--red); }
+
+  .sign-block {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule-strong);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  .sign-block .org { font-family: "Shippori Mincho", serif; font-weight: 700; font-size: 1rem; color: var(--ink); margin-top: 0.6rem; }
+
+  footer.sign { margin-top: 3rem; font-size: 0.78rem; color: var(--ink-faint); text-align: right; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 3rem 1.2rem 4rem; }
+  }
+
+  .draft{background:var(--gold-soft);border:1px solid var(--gold);border-left:4px solid var(--gold);padding:1rem 1.3rem;margin:2rem 0 0;font-size:.88rem;color:var(--ink)}
+  .ph{background:var(--red-soft-strong);color:var(--red);font-weight:700;padding:0 .25em;border-radius:3px}
+  .ph.D{background:var(--gold-soft);color:var(--gold)}.ph.C{background:var(--indigo-soft);color:var(--indigo)}
+  nav.legal{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.82rem;margin-bottom:1.6rem}
+  nav.legal a{color:var(--indigo)}.langsw{margin-left:auto}.langsw button{font:inherit;font-size:.8rem;border:1px solid var(--rule-strong);background:var(--paper-raised);color:var(--ink);padding:.15rem .7rem;cursor:pointer}
+  .langsw button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+  table.tk{width:100%;border-collapse:collapse;font-size:.88rem;margin:1rem 0}
+  table.tk th,table.tk td{border:1px solid var(--rule-strong);padding:.7rem .9rem;text-align:left;vertical-align:top;color:var(--ink-soft)}
+  table.tk th{width:30%;background:var(--paper-sunken);color:var(--ink)}
+  body[data-lang=ja] [lang=en]{display:none}body[data-lang=en] [lang=ja]{display:none}
+  .opt{border:1px dashed var(--rule-strong);padding:.8rem 1.1rem;margin:.8rem 0;font-size:.88rem}
+</style>
+</head><body data-lang="ja"><div class="wrap">
+<section lang="ja">
+<nav class="legal"><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="refund.html">返金・解約ポリシー</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="true">日本語</button> <button type="button" onclick="L('en')" aria-pressed="false">English</button></span></nav>
+<div class="eyebrow">法務ページ（下書き）</div><h1 class="title">特定商取引法に基づく表記</h1>
+<div class="draft"><b>下書き・公開前に税理士／弁護士の確認が必要です。</b>この文書は雛形であり、法的助言ではありません。<span class="ph F">［要記入］</span>は事実の記入、<span class="ph D">［要決定］</span>はオーナーの決定、<span class="ph C">［要確認］</span>は専門家の確認が必要な箇所です。すべて解消するまで公開しないでください。</div>
+<p>適用の有無・表記の過不足：<span class="ph C">［要確認：特商法の適用有無・表記項目の過不足（社会福祉法人の事業区分を含む）］</span></p><table class="tk"><tr><th>販売業者</th><td>社会福祉法人 亀龍会</td></tr><tr><th>運営統括責任者</th><td><span class="ph F">［要記入：運営統括責任者名］</span></td></tr><tr><th>代表者</th><td><span class="ph F">［要記入：代表者名（理事長等）］</span></td></tr><tr><th>所在地</th><td><span class="ph F">［要記入：所在地（郵便番号・住所）］</span></td></tr><tr><th>電話番号</th><td><span class="ph F">［要記入：電話番号（海外からの会員向け表記も）］</span>（受付：<span class="ph F">［要記入：電話・メールの受付時間と返信目安］</span>）</td></tr><tr><th>メールアドレス</th><td><span class="ph F">［要記入：問い合わせ用メールアドレス］</span></td></tr><tr><th>法人番号</th><td><span class="ph F">［要記入：法人番号（13桁）］</span></td></tr><tr><th>サイトURL</th><td><span class="ph F">［要記入：サイトURL（本番ドメイン）］</span></td></tr><tr><th>販売価格</th><td>月額（米ドル建て）：Basic USD 29／Standard USD 49／Premium USD 99（<b>たたき台</b>）。最終価格：<span class="ph D">［要決定：最終価格（現状たたき台：USD 29 / 49 / 99、月額）］</span></td></tr><tr><th>販売価格以外の必要料金</th><td>通信料（インターネット接続費用）は会員の負担です。税・VAT：<span class="ph D">［要決定：税・VAT・消費税の扱い（税込表示か、海外会員への課税）］</span></td></tr><tr><th>支払方法</th><td>Stripeによるクレジットカード等。<span class="ph D">［要決定：利用可能な支払方法（クレジット／デビットのブランド、Apple Pay等）］</span>　明細表示名：<span class="ph F">［要記入：Stripe上の請求書・明細表示名］</span></td></tr><tr><th>支払時期</th><td>申込時に初回分、以降は毎月の更新日に自動課金。更新日：<span class="ph D">［要決定：更新日の基準（申込日／毎月1日）］</span>　無料体験：<span class="ph D">［要決定：無料体験・初月割引の有無］</span></td></tr><tr><th>サービスの提供時期</th><td>お支払い確認後、すぐにご利用いただけます（ライブ配信は予定日に実施）。</td></tr><tr><th>解約・退会</th><td>会員画面（Stripeのカスタマーポータル）からいつでも手続できます。反映時期：<span class="ph D">［要決定：解約の反映時期（下記A/B/Cから選択）］</span></td></tr><tr><th>返品・返金</th><td>デジタルサービスの性質上、お客様都合による返品・返金はお受けしません（<b>案：</b><span class="ph D">［要決定：返金ルール全般（原則返金なし／例外の範囲）］</span>）。詳細は返金・解約ポリシー。<span class="ph C">［要確認：解約・返金ルールの適法性（消費者契約法・特定商取引法の解約関連規定）］</span></td></tr><tr><th>動作環境</th><td>インターネット接続と、最新のウェブブラウザ（YouTube動画を再生できる環境）。</td></tr><tr><th>特別な条件</th><td>提出動画の保存は6か月、アーカイブの公開は約6か月です。詳細は利用規約。</td></tr><tr><th>インボイス（適格請求書）</th><td><span class="ph C">［要確認：適格請求書（インボイス）・領収書の発行要否］</span></td></tr></table>
+<footer class="sign">下書き v0 ／ 運営：社会福祉法人 亀龍会</footer></section>
+<section lang="en">
+<nav class="legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="tokushoho.html">Commercial Disclosure (Japan)</a><a href="refund.html">Refund & Cancellation</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="false">日本語</button> <button type="button" onclick="L('en')" aria-pressed="true">English</button></span></nav>
+<div class="eyebrow">Legal page (DRAFT)</div><h1 class="title">Commercial Disclosure (Specified Commercial Transactions Act)</h1>
+<div class="draft"><b>DRAFT: review by a tax accountant / attorney is required before publication.</b> This is a template, not legal advice. <span class="ph F">[FILL]</span> = facts to be entered, <span class="ph D">[DECIDE]</span> = owner decision, <span class="ph C">[VERIFY]</span> = professional review needed. Do not publish until all are resolved.</div>
+<p>Applicability and sufficiency of items: <span class="ph C">[VERIFY: Whether the Specified Commercial Transactions Act applies and whether items are sufficient (including the operator’s business classification)]</span></p><table class="tk"><tr><th>Seller</th><td>Kiryukai, a social welfare corporation</td></tr><tr><th>Person responsible for operations</th><td><span class="ph F">[FILL: Name of person responsible for operations]</span></td></tr><tr><th>Representative</th><td><span class="ph F">[FILL: Name of representative]</span></td></tr><tr><th>Address</th><td><span class="ph F">[FILL: Address (postal code and street address)]</span></td></tr><tr><th>Telephone</th><td><span class="ph F">[FILL: Telephone number (with international format)]</span> (hours: <span class="ph F">[FILL: Contact hours and expected reply time]</span>)</td></tr><tr><th>Email</th><td><span class="ph F">[FILL: Contact email address]</span></td></tr><tr><th>Corporate number</th><td><span class="ph F">[FILL: Corporate number (13 digits)]</span></td></tr><tr><th>Site URL</th><td><span class="ph F">[FILL: Site URL (production domain)]</span></td></tr><tr><th>Price</th><td>Monthly, in US dollars: Basic USD 29 / Standard USD 49 / Premium USD 99 (<b>draft figures</b>). Final prices: <span class="ph D">[DECIDE: Final prices (current draft: USD 29 / 49 / 99 per month)]</span></td></tr><tr><th>Other charges</th><td>Internet connection charges are borne by the Member. Taxes / VAT: <span class="ph D">[DECIDE: Tax / VAT / consumption tax handling (tax-inclusive display, tax on overseas members)]</span></td></tr><tr><th>Payment method</th><td>Card etc. via Stripe. <span class="ph D">[DECIDE: Accepted payment methods (card brands, wallets, etc.)]</span> Statement descriptor: <span class="ph F">[FILL: Billing descriptor shown on Stripe statements]</span></td></tr><tr><th>Payment timing</th><td>First charge at signup, then automatically on each monthly renewal date. Renewal date: <span class="ph D">[DECIDE: Renewal date basis (signup date / 1st of month)]</span> Free trial: <span class="ph D">[DECIDE: Whether a free trial or first-month discount is offered]</span></td></tr><tr><th>Delivery</th><td>Available right after payment is confirmed (live classes are held on the scheduled dates).</td></tr><tr><th>Cancellation</th><td>Anytime from the member page (Stripe Customer Portal). Effective: <span class="ph D">[DECIDE: When cancellation takes effect (choose A/B/C below)]</span></td></tr><tr><th>Returns / refunds</th><td>Because this is a digital service, we do not accept returns or refunds for customer-convenience reasons (<b>proposal:</b> <span class="ph D">[DECIDE: Overall refund rule (no refunds in principle / scope of exceptions)]</span>). See the Refund &amp; Cancellation Policy. <span class="ph C">[VERIFY: Legality of cancellation/refund rules]</span></td></tr><tr><th>System requirements</th><td>Internet connection and an up-to-date web browser able to play YouTube videos.</td></tr><tr><th>Special conditions</th><td>Submitted Videos are kept for 6 months; archives stay available for about 6 months. See the Terms.</td></tr><tr><th>Qualified invoices</th><td><span class="ph C">[VERIFY: Need to issue qualified invoices / receipts]</span></td></tr></table>
+<footer class="sign">Draft v0 / Operator: Kiryukai (social welfare corporation)</footer></section>
+</div><script>function L(l){document.body.dataset.lang=l;document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(e){}}try{var s=localStorage.getItem("lang");if(s)L(s)}catch(e){}</script></body></html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>プライバシーポリシー / Privacy Policy</title>
+<style>
+  :root {
+    --ink: #1c1a17;
+    --ink-soft: #5b564c;
+    --ink-faint: #948c7c;
+    --paper: #f6f1e7;
+    --paper-raised: #fbf8f2;
+    --paper-sunken: #ece4d3;
+    --rule: rgba(28, 26, 23, 0.14);
+    --rule-strong: rgba(28, 26, 23, 0.28);
+    --red: #ab3b30;
+    --red-soft: rgba(171, 59, 48, 0.1);
+    --red-soft-strong: rgba(171, 59, 48, 0.18);
+    --indigo: #33455e;
+    --indigo-soft: rgba(51, 69, 94, 0.1);
+    --gold: #a9822f;
+    --gold-soft: rgba(169, 130, 47, 0.14);
+    --shadow: 0 1px 2px rgba(28,26,23,0.06), 0 8px 24px -12px rgba(28,26,23,0.18);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+      --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+      --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+      --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+      --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+      --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+    --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+    --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+    --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+    --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+    --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+    font-feature-settings: "palt";
+  }
+  ::selection { background: var(--red-soft-strong); }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 4.5rem 1.75rem 7rem; }
+
+  .eyebrow {
+    display: flex; align-items: center; gap: 0.7rem;
+    font-size: 0.78rem; letter-spacing: 0.14em; color: var(--red); font-weight: 700;
+    margin-bottom: 1.4rem;
+  }
+  .eyebrow::before { content: ""; width: 1.6rem; height: 1px; background: var(--red); display: inline-block; }
+
+  h1.title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 800;
+    font-size: clamp(1.7rem, 4vw, 2.2rem);
+    line-height: 1.4;
+    margin: 0 0 0.8rem;
+    text-wrap: balance;
+  }
+  .lead { color: var(--ink-soft); font-size: 0.95rem; max-width: 34rem; margin: 0.6rem 0 0; }
+  .meta-row {
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem;
+    margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    font-size: 0.82rem; color: var(--ink-faint);
+  }
+  .meta-row b { color: var(--ink-soft); font-weight: 700; }
+
+  .preface {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1.5rem 1.8rem;
+    margin: 3rem 0 3.5rem;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    box-shadow: var(--shadow);
+  }
+
+  article.clause { margin-bottom: 2.6rem; }
+  article.clause h2 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin: 0 0 0.9rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  article.clause h2 .num { color: var(--red); font-size: 0.85rem; font-weight: 700; flex-shrink: 0; }
+  article.clause p { margin: 0.7rem 0; font-size: 0.92rem; color: var(--ink-soft); }
+  article.clause ol.items, article.clause ul.items {
+    margin: 0.8rem 0; padding-left: 1.3rem; display: grid; gap: 0.5rem;
+  }
+  article.clause ol.items li, article.clause ul.items li { font-size: 0.9rem; color: var(--ink-soft); }
+
+  .highlight {
+    background: var(--red-soft);
+    border-left: 3px solid var(--red);
+    border-radius: 0 4px 4px 0;
+    padding: 1.1rem 1.4rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .highlight b { color: var(--red); }
+
+  .sign-block {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule-strong);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  .sign-block .org { font-family: "Shippori Mincho", serif; font-weight: 700; font-size: 1rem; color: var(--ink); margin-top: 0.6rem; }
+
+  footer.sign { margin-top: 3rem; font-size: 0.78rem; color: var(--ink-faint); text-align: right; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 3rem 1.2rem 4rem; }
+  }
+
+  .draft{background:var(--gold-soft);border:1px solid var(--gold);border-left:4px solid var(--gold);padding:1rem 1.3rem;margin:2rem 0 0;font-size:.88rem;color:var(--ink)}
+  .ph{background:var(--red-soft-strong);color:var(--red);font-weight:700;padding:0 .25em;border-radius:3px}
+  .ph.D{background:var(--gold-soft);color:var(--gold)}.ph.C{background:var(--indigo-soft);color:var(--indigo)}
+  nav.legal{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.82rem;margin-bottom:1.6rem}
+  nav.legal a{color:var(--indigo)}.langsw{margin-left:auto}.langsw button{font:inherit;font-size:.8rem;border:1px solid var(--rule-strong);background:var(--paper-raised);color:var(--ink);padding:.15rem .7rem;cursor:pointer}
+  .langsw button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+  table.tk{width:100%;border-collapse:collapse;font-size:.88rem;margin:1rem 0}
+  table.tk th,table.tk td{border:1px solid var(--rule-strong);padding:.7rem .9rem;text-align:left;vertical-align:top;color:var(--ink-soft)}
+  table.tk th{width:30%;background:var(--paper-sunken);color:var(--ink)}
+  body[data-lang=ja] [lang=en]{display:none}body[data-lang=en] [lang=ja]{display:none}
+  .opt{border:1px dashed var(--rule-strong);padding:.8rem 1.1rem;margin:.8rem 0;font-size:.88rem}
+</style>
+</head><body data-lang="ja"><div class="wrap">
+<section lang="ja">
+<nav class="legal"><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="refund.html">返金・解約ポリシー</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="true">日本語</button> <button type="button" onclick="L('en')" aria-pressed="false">English</button></span></nav>
+<div class="eyebrow">法務ページ（下書き）</div><h1 class="title">プライバシーポリシー</h1>
+<div class="draft"><b>下書き・公開前に税理士／弁護士の確認が必要です。</b>この文書は雛形であり、法的助言ではありません。<span class="ph F">［要記入］</span>は事実の記入、<span class="ph D">［要決定］</span>はオーナーの決定、<span class="ph C">［要確認］</span>は専門家の確認が必要な箇所です。すべて解消するまで公開しないでください。</div>
+<p>当会（社会福祉法人 亀龍会）は、「亀龍会オンライン道場」で取り扱う個人情報を、次のとおり扱います。制定日：<span class="ph F">［要記入：制定日・施行日］</span></p><article class="clause"><h2><span class="num">1</span>事業者情報</h2><p>社会福祉法人 亀龍会／所在地：<span class="ph F">［要記入：所在地（郵便番号・住所）］</span>／代表者：<span class="ph F">［要記入：代表者名（理事長等）］</span>／法人番号：<span class="ph F">［要記入：法人番号（13桁）］</span>／窓口：<span class="ph F">［要記入：個人情報の問い合わせ窓口（部署・担当者・メール）］</span></p></article><article class="clause"><h2><span class="num">2</span>取得する情報</h2><table class="tk"><tr><th>会員がご提供</th><td>メールアドレス、表示名、言語設定</td></tr><tr><th>サービス利用に伴い生成</th><td>プラン・契約状態（Stripeの顧客ID等）、XP・帯・連続ログイン日数、昇級審査の申請と指導者の結果・コメント、視聴・ライブ参加・ログインなどの履歴（XP付与の記録）</td></tr><tr><th>会員がアップロード</th><td>提出動画（音声・映像、映り込む人物を含む）</td></tr><tr><th>技術的情報</th><td>ログイン用セッション（クッキー）、ログインメール送信・アクセス制限のための記録（IPアドレス等を含み得る）。保存期間：<span class="ph F">［要記入：ログインメール送信記録・アクセス制限記録（IP等）の保存期間］</span></td></tr><tr><th>決済情報</th><td>クレジットカード番号等は<b>Stripeが保持</b>し、当会は保持しません。当会が持つのはStripe上の顧客・契約の識別子と契約状態です</td></tr></table></article><article class="clause"><h2><span class="num">3</span>利用目的</h2><ul class="items"><li>会員認証、アカウント管理、ログインメールの送信</li><li>ライブ・アーカイブ等の提供、契約・決済・解約の管理</li><li>XP・帯・昇級審査の運用と指導</li><li>お問い合わせ対応、重要なお知らせの連絡</li><li>不正利用の防止、サービスの品質・安全性の維持</li><li>法令上の義務の履行</li></ul></article><article class="clause"><h2><span class="num">4</span>保存期間</h2><ul class="items"><li>提出動画：アップロードから6か月（180日）で自動削除。</li><li>アーカイブ動画：公開から約6か月で自動的に非表示（または非公開）。</li><li>アカウント情報・XP等：退会（アカウント削除）まで。退会時に当会のデータベースから削除します。</li><li>決済記録：Stripeが法令等に従い保持する期間。</li><li>視聴履歴・XP・決済関連記録の保存期間の最終確認：<span class="ph C">［要確認：視聴履歴・XP・決済関連記録の保存期間と法定保存義務］</span></li></ul></article><article class="clause"><h2><span class="num">5</span>第三者提供・委託先（外部サービス）</h2><p>当会は、本人の同意または法令に基づく場合を除き、個人情報を第三者に提供しません。サービスの運営のため、次の事業者に取扱いを委託し、または各社のサービス上で情報が処理されます。</p><table class="tk"><tr><th>Stripe, Inc.（米国）</th><td>決済・定期課金・カスタマーポータル</td></tr><tr><th>Cloudflare, Inc.（米国）</th><td>ウェブ配信、API、データベース、提出動画の保存（R2）</td></tr><tr><th>Resend（米国）</th><td>ログイン用メールの送信（メールアドレスを処理）</td></tr><tr><th>YouTube／Google LLC（米国）</th><td>ライブ配信・アーカイブ動画の配信（視聴時にGoogle側でも情報が取得される場合があります。Googleのポリシーが適用されます）</td></tr></table></article><article class="clause"><h2><span class="num">6</span>海外への移転</h2><p>上記委託先は主に米国の事業者であり、会員の個人データは日本国外で処理・保存される場合があります。当会は、委託先との契約等を通じて必要な保護措置を講じます。対応の要否と文言：<span class="ph C">［要確認：海外移転・外国の個人情報保護法（GDPR/CCPA等）対応の要否と文言］</span></p></article><article class="clause"><h2><span class="num">7</span>未成年者</h2><p>未成年者のご利用には、保護者の同意が必要です。保護者は、お子様の情報の開示・訂正・削除を請求できます。年齢要件：<span class="ph D">［要決定：年齢要件（例：13歳未満不可／18歳未満は保護者同意）］</span>／同意の取得方法：<span class="ph D">［要決定：未成年の保護者同意の取得方法（登録時チェックのみか、書面か）］</span>／<span class="ph C">［要確認：未成年者の契約・保護者同意の有効性］</span></p></article><article class="clause"><h2><span class="num">8</span>開示・訂正・削除などのご請求</h2><p>ご本人（未成年者は保護者）は、保有個人データの開示・訂正・利用停止・削除を請求できます。会員画面から退会すると、当会のデータベース上の個人データと提出動画が削除され、定期課金が解約されます。それ以外のご請求や、退会後の確認は、窓口（<span class="ph F">［要記入：個人情報の問い合わせ窓口（部署・担当者・メール）］</span>）にご連絡ください。ご本人確認のうえ、<span class="ph D">［要決定：削除請求への対応期限（例：30日以内）］</span>に対応します。</p></article><article class="clause"><h2><span class="num">9</span>安全管理</h2><p>通信の暗号化、アクセス権限の管理（会員・指導者・管理者）、秘密情報の分離管理などの措置を講じます。ただし、完全な安全性を保証するものではありません。</p></article><article class="clause"><h2><span class="num">10</span>クッキー</h2><p>ログイン状態の維持のため、必須のセッション用クッキーを使用します。広告・追跡目的のクッキーは、本サービス自身では使用しません（YouTubeの埋め込み動画ではGoogleのクッキー等が使用される場合があります）。</p></article><article class="clause"><h2><span class="num">11</span>改定</h2><p>本ポリシーを改定する場合は、本サイトに掲載します。重要な変更は会員へ通知します。</p></article><article class="clause"><h2><span class="num">12</span>お問い合わせ窓口</h2><p><span class="ph F">［要記入：個人情報の問い合わせ窓口（部署・担当者・メール）］</span>／<span class="ph F">［要記入：問い合わせ用メールアドレス］</span>／<span class="ph F">［要記入：電話・メールの受付時間と返信目安］</span></p></article>
+<footer class="sign">下書き v0 ／ 運営：社会福祉法人 亀龍会</footer></section>
+<section lang="en">
+<nav class="legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="tokushoho.html">Commercial Disclosure (Japan)</a><a href="refund.html">Refund & Cancellation</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="false">日本語</button> <button type="button" onclick="L('en')" aria-pressed="true">English</button></span></nav>
+<div class="eyebrow">Legal page (DRAFT)</div><h1 class="title">Privacy Policy</h1>
+<div class="draft"><b>DRAFT: review by a tax accountant / attorney is required before publication.</b> This is a template, not legal advice. <span class="ph F">[FILL]</span> = facts to be entered, <span class="ph D">[DECIDE]</span> = owner decision, <span class="ph C">[VERIFY]</span> = professional review needed. Do not publish until all are resolved.</div>
+<p>Kiryukai (the &ldquo;Operator&rdquo;, a social welfare corporation) handles personal information in &ldquo;Kiryukai Online Dojo&rdquo; as follows. Effective: <span class="ph F">[FILL: Enactment / effective date]</span></p><article class="clause"><h2><span class="num">1</span>Operator</h2><p>Kiryukai (social welfare corporation) / Address: <span class="ph F">[FILL: Address (postal code and street address)]</span> / Representative: <span class="ph F">[FILL: Name of representative]</span> / Corporate number: <span class="ph F">[FILL: Corporate number (13 digits)]</span> / Contact: <span class="ph F">[FILL: Privacy contact (department, person, email)]</span></p></article><article class="clause"><h2><span class="num">2</span>Information we collect</h2><table class="tk"><tr><th>Provided by you</th><td>Email address, display name, language setting</td></tr><tr><th>Generated through use</th><td>Plan and subscription status (e.g. Stripe customer ID), XP, belt and login-streak data, belt-exam requests with instructor results and comments, and activity history (watching, live attendance, login) used to award XP</td></tr><tr><th>Uploaded by you</th><td>Submitted Videos (audio and video, including any people who appear)</td></tr><tr><th>Technical</th><td>Login session cookie; records for login-email sending and rate limiting (may include IP address). Retention: <span class="ph F">[FILL: Retention period of login-email and rate-limit records (including IP)]</span></td></tr><tr><th>Payment</th><td>Card numbers etc. are <b>held by Stripe</b>, not by us. We hold only Stripe customer / subscription identifiers and status</td></tr></table></article><article class="clause"><h2><span class="num">3</span>Purposes of use</h2><ul class="items"><li>Authentication, account management and sending login emails</li><li>Providing live classes and archives; managing subscriptions, payments and cancellations</li><li>Running XP, belts and belt exams, and coaching</li><li>Responding to inquiries and sending important notices</li><li>Preventing abuse and maintaining quality and safety</li><li>Complying with legal obligations</li></ul></article><article class="clause"><h2><span class="num">4</span>Retention</h2><ul class="items"><li>Submitted Videos: deleted automatically 6 months (180 days) after upload.</li><li>Archived videos: hidden (or set private) automatically about 6 months after release.</li><li>Account data and XP: until you delete your account; on deletion we erase them from our database.</li><li>Payment records: for the period Stripe retains them under law and its policies.</li><li>Final check of retention for viewing history, XP and payment-related records: <span class="ph C">[VERIFY: Retention of viewing history, XP and payment-related records, and statutory retention duties]</span></li></ul></article><article class="clause"><h2><span class="num">5</span>Sharing and service providers</h2><p>We do not provide personal information to third parties except with consent or as required by law. To run the Service, the following providers process information on our behalf or on their own services.</p><table class="tk"><tr><th>Stripe, Inc. (USA)</th><td>Payments, recurring billing, Customer Portal</td></tr><tr><th>Cloudflare, Inc. (USA)</th><td>Web delivery, API, database, storage of Submitted Videos (R2)</td></tr><tr><th>Resend (USA)</th><td>Sending login emails (processes your email address)</td></tr><tr><th>YouTube / Google LLC (USA)</th><td>Delivery of live streams and archive videos (Google may also collect information when you watch; Google&rsquo;s policies apply)</td></tr></table></article><article class="clause"><h2><span class="num">6</span>Transfers abroad</h2><p>These providers are mainly based in the United States, so your personal data may be processed and stored outside Japan. We take necessary protective measures through our contracts with them. Need and wording: <span class="ph C">[VERIFY: Need and wording for cross-border transfer and foreign privacy laws (GDPR/CCPA etc.)]</span></p></article><article class="clause"><h2><span class="num">7</span>Minors</h2><p>Use by minors requires guardian consent. A guardian may request disclosure, correction or deletion of the child&rsquo;s data. Age requirement: <span class="ph D">[DECIDE: Age requirement (e.g. under 13 not allowed; under 18 needs guardian consent)]</span> / Consent method: <span class="ph D">[DECIDE: How guardian consent is collected (checkbox only or written)]</span> / <span class="ph C">[VERIFY: Validity of contracts with minors and guardian consent]</span></p></article><article class="clause"><h2><span class="num">8</span>Access, correction and deletion requests</h2><p>You (or a guardian for a minor) may request disclosure, correction, suspension of use or deletion of your personal data. Deleting your account from the member page erases your personal data and Submitted Videos from our database and cancels recurring billing. For other requests, or to check after deletion, contact <span class="ph F">[FILL: Privacy contact (department, person, email)]</span>. After identity verification we respond <span class="ph D">[DECIDE: Response deadline for deletion requests (e.g. within 30 days)]</span>.</p></article><article class="clause"><h2><span class="num">9</span>Security</h2><p>We apply measures such as encrypted communication, role-based access control (member / instructor / admin) and separate management of secrets. No system is perfectly secure.</p></article><article class="clause"><h2><span class="num">10</span>Cookies</h2><p>We use an essential session cookie to keep you logged in. The Service itself uses no advertising or tracking cookies (embedded YouTube videos may set Google cookies).</p></article><article class="clause"><h2><span class="num">11</span>Changes</h2><p>Changes are posted on this site; important changes are notified to Members.</p></article><article class="clause"><h2><span class="num">12</span>Contact</h2><p><span class="ph F">[FILL: Privacy contact (department, person, email)]</span> / <span class="ph F">[FILL: Contact email address]</span> / <span class="ph F">[FILL: Contact hours and expected reply time]</span></p></article>
+<footer class="sign">Draft v0 / Operator: Kiryukai (social welfare corporation)</footer></section>
+</div><script>function L(l){document.body.dataset.lang=l;document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(e){}}try{var s=localStorage.getItem("lang");if(s)L(s)}catch(e){}</script></body></html>

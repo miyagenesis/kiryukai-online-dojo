@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>返金・解約ポリシー / Refund & Cancellation Policy</title>
+<style>
+  :root {
+    --ink: #1c1a17;
+    --ink-soft: #5b564c;
+    --ink-faint: #948c7c;
+    --paper: #f6f1e7;
+    --paper-raised: #fbf8f2;
+    --paper-sunken: #ece4d3;
+    --rule: rgba(28, 26, 23, 0.14);
+    --rule-strong: rgba(28, 26, 23, 0.28);
+    --red: #ab3b30;
+    --red-soft: rgba(171, 59, 48, 0.1);
+    --red-soft-strong: rgba(171, 59, 48, 0.18);
+    --indigo: #33455e;
+    --indigo-soft: rgba(51, 69, 94, 0.1);
+    --gold: #a9822f;
+    --gold-soft: rgba(169, 130, 47, 0.14);
+    --shadow: 0 1px 2px rgba(28,26,23,0.06), 0 8px 24px -12px rgba(28,26,23,0.18);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+      --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+      --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+      --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+      --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+      --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #f1ebdd; --ink-soft: #bdb39d; --ink-faint: #857c6a;
+    --paper: #17140f; --paper-raised: #201b14; --paper-sunken: #0f0d0a;
+    --rule: rgba(241, 235, 221, 0.14); --rule-strong: rgba(241, 235, 221, 0.26);
+    --red: #d38273; --red-soft: rgba(211, 130, 115, 0.14); --red-soft-strong: rgba(211, 130, 115, 0.24);
+    --indigo: #91a5c4; --indigo-soft: rgba(145, 165, 196, 0.14);
+    --gold: #d3b262; --gold-soft: rgba(211, 178, 98, 0.16);
+    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -16px rgba(0,0,0,0.6);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+    font-feature-settings: "palt";
+  }
+  ::selection { background: var(--red-soft-strong); }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 4.5rem 1.75rem 7rem; }
+
+  .eyebrow {
+    display: flex; align-items: center; gap: 0.7rem;
+    font-size: 0.78rem; letter-spacing: 0.14em; color: var(--red); font-weight: 700;
+    margin-bottom: 1.4rem;
+  }
+  .eyebrow::before { content: ""; width: 1.6rem; height: 1px; background: var(--red); display: inline-block; }
+
+  h1.title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 800;
+    font-size: clamp(1.7rem, 4vw, 2.2rem);
+    line-height: 1.4;
+    margin: 0 0 0.8rem;
+    text-wrap: balance;
+  }
+  .lead { color: var(--ink-soft); font-size: 0.95rem; max-width: 34rem; margin: 0.6rem 0 0; }
+  .meta-row {
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem;
+    margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    font-size: 0.82rem; color: var(--ink-faint);
+  }
+  .meta-row b { color: var(--ink-soft); font-weight: 700; }
+
+  .preface {
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1.5rem 1.8rem;
+    margin: 3rem 0 3.5rem;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    box-shadow: var(--shadow);
+  }
+
+  article.clause { margin-bottom: 2.6rem; }
+  article.clause h2 {
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin: 0 0 0.9rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  article.clause h2 .num { color: var(--red); font-size: 0.85rem; font-weight: 700; flex-shrink: 0; }
+  article.clause p { margin: 0.7rem 0; font-size: 0.92rem; color: var(--ink-soft); }
+  article.clause ol.items, article.clause ul.items {
+    margin: 0.8rem 0; padding-left: 1.3rem; display: grid; gap: 0.5rem;
+  }
+  article.clause ol.items li, article.clause ul.items li { font-size: 0.9rem; color: var(--ink-soft); }
+
+  .highlight {
+    background: var(--red-soft);
+    border-left: 3px solid var(--red);
+    border-radius: 0 4px 4px 0;
+    padding: 1.1rem 1.4rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .highlight b { color: var(--red); }
+
+  .sign-block {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule-strong);
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  .sign-block .org { font-family: "Shippori Mincho", serif; font-weight: 700; font-size: 1rem; color: var(--ink); margin-top: 0.6rem; }
+
+  footer.sign { margin-top: 3rem; font-size: 0.78rem; color: var(--ink-faint); text-align: right; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 3rem 1.2rem 4rem; }
+  }
+
+  .draft{background:var(--gold-soft);border:1px solid var(--gold);border-left:4px solid var(--gold);padding:1rem 1.3rem;margin:2rem 0 0;font-size:.88rem;color:var(--ink)}
+  .ph{background:var(--red-soft-strong);color:var(--red);font-weight:700;padding:0 .25em;border-radius:3px}
+  .ph.D{background:var(--gold-soft);color:var(--gold)}.ph.C{background:var(--indigo-soft);color:var(--indigo)}
+  nav.legal{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.82rem;margin-bottom:1.6rem}
+  nav.legal a{color:var(--indigo)}.langsw{margin-left:auto}.langsw button{font:inherit;font-size:.8rem;border:1px solid var(--rule-strong);background:var(--paper-raised);color:var(--ink);padding:.15rem .7rem;cursor:pointer}
+  .langsw button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+  table.tk{width:100%;border-collapse:collapse;font-size:.88rem;margin:1rem 0}
+  table.tk th,table.tk td{border:1px solid var(--rule-strong);padding:.7rem .9rem;text-align:left;vertical-align:top;color:var(--ink-soft)}
+  table.tk th{width:30%;background:var(--paper-sunken);color:var(--ink)}
+  body[data-lang=ja] [lang=en]{display:none}body[data-lang=en] [lang=ja]{display:none}
+  .opt{border:1px dashed var(--rule-strong);padding:.8rem 1.1rem;margin:.8rem 0;font-size:.88rem}
+</style>
+</head><body data-lang="ja"><div class="wrap">
+<section lang="ja">
+<nav class="legal"><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="refund.html">返金・解約ポリシー</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="true">日本語</button> <button type="button" onclick="L('en')" aria-pressed="false">English</button></span></nav>
+<div class="eyebrow">法務ページ（下書き）</div><h1 class="title">返金・解約ポリシー</h1>
+<div class="draft"><b>下書き・公開前に税理士／弁護士の確認が必要です。</b>この文書は雛形であり、法的助言ではありません。<span class="ph F">［要記入］</span>は事実の記入、<span class="ph D">［要決定］</span>はオーナーの決定、<span class="ph C">［要確認］</span>は専門家の確認が必要な箇所です。すべて解消するまで公開しないでください。</div>
+<p>制定日：<span class="ph F">［要記入：制定日・施行日］</span>／全体の返金ルール：<span class="ph D">［要決定：返金ルール全般（原則返金なし／例外の範囲）］</span>／適法性：<span class="ph C">［要確認：解約・返金ルールの適法性（消費者契約法・特定商取引法の解約関連規定）］</span></p><article class="clause"><h2><span class="num">1</span>解約の方法</h2><p>会員画面の「プラン管理」（Stripeのカスタマーポータル）から、いつでも解約できます。メール等で依頼する必要はありません。解約しても、すでに支払った期間の分は、下記の選択肢に従って利用できます。</p></article><article class="clause"><h2><span class="num">2</span>月の途中で解約した場合（選択肢）</h2><p><span class="ph D">［要決定：解約の反映時期（下記A/B/Cから選択）］</span></p><div class="opt"><b>A案：</b>解約手続をした時点で自動更新を止め、<b>支払い済みの期間の末日まで</b>利用できる。返金なし。（最も一般的で運用が簡単）</div><div class="opt"><b>B案：</b>解約手続をした時点で<b>直ちに</b>利用を終了する。返金なし。</div><div class="opt"><b>C案：</b>解約時点で直ちに終了し、<b>残り日数を日割りで返金</b>する。（Stripe上の手作業・手数料が発生）</div><p>日割り計算：<span class="ph D">［要決定：日割り計算・月途中解約の扱い］</span></p></article><article class="clause"><h2><span class="num">3</span>更新日</h2><p>毎月の更新日に、翌1か月分が自動で課金されます。更新日の基準：<span class="ph D">［要決定：更新日の基準（申込日／毎月1日）］</span>。解約は次回更新日の<b>前</b>に手続してください（解約期限：<span class="ph D">［要決定：解約の反映時期（下記A/B/Cから選択）］</span>）。</p></article><article class="clause"><h2><span class="num">4</span>返金</h2><ol class="items"><li>原則：支払い済みの料金は返金しません。</li><li>例外の候補（採否を決定）：二重課金・誤課金／当会の都合による長期のサービス停止／初回申込から一定日数内の返金（例：7日以内）／<span class="ph D">［要決定：返金ルール全般（原則返金なし／例外の範囲）］</span></li><li>返金する場合は、原則として元の支払方法へStripeを通じて行います。反映までカード会社により数日〜数週間かかることがあります。</li></ol></article><article class="clause"><h2><span class="num">5</span>無料体験・割引</h2><p><span class="ph D">［要決定：無料体験・初月割引の有無］</span></p></article><article class="clause"><h2><span class="num">6</span>支払い失敗</h2><p>更新時の決済に失敗した場合、再試行と猶予期間のあと、有料機能の利用を停止します。猶予期間：<span class="ph D">［要決定：支払い失敗時の猶予（現状コード：3日）］</span>。未払いのまま退会しても、既に発生した料金は免除されません。</p></article><article class="clause"><h2><span class="num">7</span>当会から会員資格を解除した場合</h2><p>規約違反による解除の場合、原則として返金しません。当会の都合によるサービス終了の場合は、未経過期間に応じた返金を検討します。（要決定：<span class="ph D">［要決定：返金ルール全般（原則返金なし／例外の範囲）］</span>）</p></article><article class="clause"><h2><span class="num">8</span>退会との違い</h2><p>「解約」は有料プランの更新を止めることです。「退会」はアカウントと個人データ、提出動画を削除します。退会すると定期課金も解約されますが、既払い料金の返金はありません。</p></article><article class="clause"><h2><span class="num">9</span>為替・手数料</h2><p>料金は米ドルです。為替レートやカード会社の手数料は会員の負担となる場合があります。返金時にStripe手数料が戻らないことがあります。税・VAT：<span class="ph D">［要決定：税・VAT・消費税の扱い（税込表示か、海外会員への課税）］</span></p></article><article class="clause"><h2><span class="num">10</span>窓口</h2><p><span class="ph F">［要記入：問い合わせ用メールアドレス］</span>／<span class="ph F">［要記入：電話・メールの受付時間と返信目安］</span></p></article>
+<footer class="sign">下書き v0 ／ 運営：社会福祉法人 亀龍会</footer></section>
+<section lang="en">
+<nav class="legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="tokushoho.html">Commercial Disclosure (Japan)</a><a href="refund.html">Refund & Cancellation</a><span class="langsw"><button type="button" onclick="L('ja')" aria-pressed="false">日本語</button> <button type="button" onclick="L('en')" aria-pressed="true">English</button></span></nav>
+<div class="eyebrow">Legal page (DRAFT)</div><h1 class="title">Refund & Cancellation Policy</h1>
+<div class="draft"><b>DRAFT: review by a tax accountant / attorney is required before publication.</b> This is a template, not legal advice. <span class="ph F">[FILL]</span> = facts to be entered, <span class="ph D">[DECIDE]</span> = owner decision, <span class="ph C">[VERIFY]</span> = professional review needed. Do not publish until all are resolved.</div>
+<p>Effective: <span class="ph F">[FILL: Enactment / effective date]</span> / Overall refund rule: <span class="ph D">[DECIDE: Overall refund rule (no refunds in principle / scope of exceptions)]</span> / Legality: <span class="ph C">[VERIFY: Legality of cancellation/refund rules]</span></p><article class="clause"><h2><span class="num">1</span>How to cancel</h2><p>You can cancel at any time from &ldquo;Manage plan&rdquo; on the member page (Stripe Customer Portal). No email request is needed. After cancelling, you can use the period you have already paid for according to the option chosen below.</p></article><article class="clause"><h2><span class="num">2</span>Cancelling mid-month (options)</h2><p><span class="ph D">[DECIDE: When cancellation takes effect (choose A/B/C below)]</span></p><div class="opt"><b>Option A:</b> Auto-renewal stops when you cancel, and you keep access <b>until the end of the paid period</b>. No refund. (Most common and simplest to run.)</div><div class="opt"><b>Option B:</b> Access ends <b>immediately</b> on cancellation. No refund.</div><div class="opt"><b>Option C:</b> Access ends immediately and the <b>remaining days are refunded pro rata</b>. (Manual work and fees on Stripe.)</div><p>Proration: <span class="ph D">[DECIDE: Proration and mid-month cancellation]</span></p></article><article class="clause"><h2><span class="num">3</span>Renewal date</h2><p>The next month is charged automatically on each renewal date. Renewal date basis: <span class="ph D">[DECIDE: Renewal date basis (signup date / 1st of month)]</span>. Cancel <b>before</b> the next renewal date (cancellation deadline: <span class="ph D">[DECIDE: When cancellation takes effect (choose A/B/C below)]</span>).</p></article><article class="clause"><h2><span class="num">4</span>Refunds</h2><ol class="items"><li>In principle, fees already paid are not refunded.</li><li>Candidate exceptions (to be decided): double or erroneous charges / long outage caused by us / refund within a set number of days of first signup (e.g. 7 days) / <span class="ph D">[DECIDE: Overall refund rule (no refunds in principle / scope of exceptions)]</span></li><li>Refunds, where made, are returned to the original payment method through Stripe. Card issuers may take several days to weeks to post them.</li></ol></article><article class="clause"><h2><span class="num">5</span>Free trial / discounts</h2><p><span class="ph D">[DECIDE: Whether a free trial or first-month discount is offered]</span></p></article><article class="clause"><h2><span class="num">6</span>Failed payments</h2><p>If a renewal payment fails, paid features are suspended after retries and a grace period. Grace period: <span class="ph D">[DECIDE: Grace period after failed payment (current code: 3 days)]</span>. Deleting your account while unpaid does not waive charges already incurred.</p></article><article class="clause"><h2><span class="num">7</span>Membership terminated by us</h2><p>If we terminate for a Terms violation, there is in principle no refund. If we end the Service for our own reasons, we will consider a refund for the unused period. (To decide: <span class="ph D">[DECIDE: Overall refund rule (no refunds in principle / scope of exceptions)]</span>)</p></article><article class="clause"><h2><span class="num">8</span>Cancellation vs. account deletion</h2><p>&ldquo;Cancellation&rdquo; stops renewal of the paid plan. &ldquo;Account deletion&rdquo; erases your account, personal data and Submitted Videos. Deleting also cancels recurring billing, but fees already paid are not refunded.</p></article><article class="clause"><h2><span class="num">9</span>Exchange rates and fees</h2><p>Prices are in US dollars. Exchange rates and card-issuer fees may be borne by the Member. Stripe fees may not be returned on refund. Taxes / VAT: <span class="ph D">[DECIDE: Tax / VAT / consumption tax handling (tax-inclusive display, tax on overseas members)]</span></p></article><article class="clause"><h2><span class="num">10</span>Contact</h2><p><span class="ph F">[FILL: Contact email address]</span> / <span class="ph F">[FILL: Contact hours and expected reply time]</span></p></article>
+<footer class="sign">Draft v0 / Operator: Kiryukai (social welfare corporation)</footer></section>
+</div><script>function L(l){document.body.dataset.lang=l;document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(e){}}try{var s=localStorage.getItem("lang");if(s)L(s)}catch(e){}</script></body></html>
