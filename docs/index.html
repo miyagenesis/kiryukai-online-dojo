@@ -1948,6 +1948,12 @@ body[data-view="staff"] #slash,body[data-view="staff"] #kiai,body[data-view="sta
   .kt-go .kw{animation:none}
   .fx-tilt{transform:none!important}
 }
+
+  /* mobile fix: 注記ボックス（混在テキスト）が横並びで潰れる／はみ出すのを防ぐ */
+  .banner[data-i18n-html]{ display:block; overflow-wrap:anywhere; }
+  .banner[data-i18n-html] b{ white-space:normal; display:inline; }
+  .banner > span{ min-width:0; overflow-wrap:anywhere; }
+  img, video{ max-width:100%; }
 </style>
 
 <!-- ==================== LOGIN ==================== -->
