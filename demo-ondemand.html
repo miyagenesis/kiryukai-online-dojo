@@ -3431,7 +3431,7 @@ body[data-view="staff"] #slash,body[data-view="staff"] #kiai,body[data-view="sta
       'v9.sound':'音を出して見る',
       'v9.scroll':'スクロール',
       'v9.s.sig':'選手の特徴',
-      'v9.s.board':'コーナーボード',
+      'v9.s.board':'コーナーボード','v9.s.rec':'戦績',
       'v9.s.mat':'マットから',
       'v9.s.live':'次のライブ',
       'v9.s.rel':'関連動画',
@@ -3943,7 +3943,7 @@ body[data-view="staff"] #slash,body[data-view="staff"] #kiai,body[data-view="sta
       'v9.sound':'Play with sound',
       'v9.scroll':'SCROLL',
       'v9.s.sig':'ATHLETE TRAITS',
-      'v9.s.board':'CORNER BOARD',
+      'v9.s.board':'CORNER BOARD','v9.s.rec':'RECORD',
       'v9.s.mat':'FROM THE MAT',
       'v9.s.live':'NEXT LIVE',
       'v9.s.rel':'RELATED',
@@ -10383,6 +10383,18 @@ body[data-view="staff"] .tc-card[data-v9r],body[data-view="staff"] .v7-tile[data
 :lang(ja) .v9c-cell b{text-transform:none;font-size:1.2rem}
 .v9c-cell.smp{background:transparent;outline:1px dashed var(--line-strong);outline-offset:-5px}
 .v9c-cell.smp b{color:var(--bone-2)}
+
+.v9c-recmeta{margin:0 0 14px;font-size:15px;line-height:1.7;color:var(--bone-2)}
+.v9c-rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2px;background:var(--line-strong);border:1px solid var(--line-strong)}
+.v9c-rg{background:var(--lacquer-2);padding:16px 18px}
+.v9c-rg h4{margin:0 0 12px;font:600 14px/1.2 var(--f-mono);letter-spacing:.12em;color:var(--cch)}
+.v9c-rg h5{margin:16px 0 8px;font:600 14px/1.2 var(--f-mono);letter-spacing:.1em;color:var(--bone)}
+.v9c-rg ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.v9c-rg li{position:relative;padding-left:14px;font-size:15px;line-height:1.6;color:var(--bone-2)}
+.v9c-rg li::before{content:"";position:absolute;left:0;top:.8em;width:6px;height:2px;background:var(--line-strong)}
+.v9c-rg li.hl{color:var(--bone)}
+.v9c-rg li.hl::before{background:var(--cch)}
+.v9c-rg li b{color:var(--cch);font-weight:700}
 .v9-pill{display:inline-block;align-self:flex-start;padding:5px 8px;background:var(--gold-hot);color:#0a0a0c;font:700 14px/1 var(--f-mono);letter-spacing:.1em}
 .v9c-bq{flex:1 1 260px;margin:0;padding:20px 22px;background:var(--lacquer-2);border-left:5px solid var(--cc);font:400 clamp(1.2rem,2vw,1.55rem)/1.5 "Shippori Mincho",serif;color:var(--bone)}
 .v9c-bq small{display:block;margin-top:12px;font:600 14px var(--f-mono);letter-spacing:.1em;color:var(--bone-2);text-transform:uppercase}
@@ -10546,6 +10558,18 @@ body[data-view="staff"] #v9-cur{display:none}
     return a.find(x => x.ms >= now) || null;
   }
   const cell = (label, val, smp) => '<div class="v9c-cell' + (smp ? ' smp' : '') + '"><span>' + E(label) + '</span><b>' + E(val || '—') + '</b>' + (smp ? '<em class="v9-pill" style="font-style:normal">' + E(t('v9.sample')) + '</em>' : '') + '</div>';
+const RECORDS = {"yamauchi": {"meta": "得意技｜上段刻み突き　／　出身校｜近畿大学呉工学部　／　亀龍会空手道部（R7年4月入社）・ナショナルチーム（R6・7年）", "g": [["高校", ["全国選抜大会　個人組手　第5位", "全国選抜大会　団体組手　{準優勝}"]], ["大学", ["WKF第1回ワールドカップ（スペイン）　団体組手　{第3位}", "アジアシニア空手道選手権大会　団体組手　{優勝}", "全日本学生空手道選手権大会　団体組手　{優勝}", "全日本学生空手道選手権大会　個人組手　{準優勝}（2年連続）", "世界アンダー21空手道選手権大会　個人組手　{第3位}", "…その他　国内大会多数入賞あり"]], ["実業団　令和7年度", ["アジア大会（ウズベキスタン・タシュケント）　団体組手　{第3位}", "全日本実業団空手道連盟 第5回西日本大会　団体組手　第5位", "全日本実業団空手道連盟 第5回西日本大会　個人組手　ベスト16", "九州地区空手道選手権大会（長崎県代表）　組手重量級　{優勝}", "第5回全日本実業団空手道選手権大会　団体組手　{優勝}", "KARATE1シリーズA オーストリア・ザルツブルグ大会　個人組手　{準優勝}", "KARATE1シリーズA クアラルンプール大会　個人組手　{優勝}", "倉敷杯 第63回近県空手道選手権大会　団体組手　{優勝}", "第53回全日本空手道選手権大会（長崎県代表）　男子団体組手　出場", "プレミアリーグ2026 イスタンブール大会　男子個人組手　出場", "KARATE1プレミアリーグ イタリア（ローマ）大会　個人組手　第5位", "倉敷市スポーツ奨励賞　受賞"]], ["実業団　令和8年度", ["西日本実業団大会　男子個人形組手　{優勝}", "第22回アジアシニア空手道選手権大会　個人組手　{第3位}／団体組手　{第3位}", "KARATE1プレミアリーグ2026（ラバト）　個人組手　第5位", "九州地区空手道選手権大会（長崎県代表）　組手重量級　{第3位}／団体組手　{優勝}"]]]}, "toyoda": {"meta": "得意技｜上段刻み突き　／　出身校｜近畿大学呉工学部　／　亀龍会空手道部（R8年8月入社）・ナショナルチーム（R8年）", "g": [["高校", ["ナショナルチーム　3年所属", "インターハイ　団体組手　{準優勝}", "インターハイ代替試合　個人組手　{第3位}"]], ["大学", ["全日本大学空手道選手権大会　団体組手　{優勝}", "全日本学生空手道選手権大会　個人組手　{優勝}", "全日本空手道選手権大会　団体組手　{優勝}", "佐賀国民スポーツ大会　個人組手　{3位}／団体組手　{2位}", "和道会世界空手道選手権大会　個人組手　{優勝}／団体組手　{優勝}", "アジアシニア空手道選手権大会　団体組手　3位", "シリーズA　個人組手　{第3位}", "ナショナルチーム　所属", "…その他　国内大会多数入賞あり"]]]}, "funada": {"meta": "得意技｜チャタンヤラ・クーサンクー　／　出身校｜帝京大学　／　亀龍会空手道部（R6年4月入社）・ナショナルチーム（R6・7年）", "g": [["高校", [["1年"], "世界ジュニア空手道選手権大会　男子個人形　{優勝}", "アジアジュニア空手道選手権　男子個人形　{優勝}", "全国高等学校空手道選抜大会　男子個人形　{優勝}", ["2年"], "アジアジュニア空手道選手権　男子個人形　{優勝}", "全国高等学校空手道選手権大会　男子個人形　{優勝}", "全日本選手権大会　5位", ["3年"], "アジアジュニア空手道選手権　男子個人形　{準優勝}", "全国高等学校空手道選手権大会　男子個人形　{優勝}", "いばらき国体　少年少女形　個人　{優勝}"]], ["大学", [["2回生"], "全日本空手道選手権大会　男子個人形　第5位", "全日本学生選手権大会　男子個人形　{優勝}", ["3回生"], "全日本空手道選手権大会　男子個人形　{第3位}", "KARATE1シリーズA 2023 アテネ　男子個人形　{優勝}", "全日本学生選手権大会　男子個人形　{優勝}（2連覇）", "KARATE1プレミアリーグ カイロ2023　第5位", ["4回生"], "全日本学生選手権大会　男子個人形　{優勝}（3連覇）", "KARATE1プレミアリーグ 福岡2023　第7位", "KARATE1プレミアリーグ ダブリン2023　第5位", "KARATE1プレミアリーグ ラバト2023　{第3位}", "全日本空手道選手権大会　{第3位}"]], ["実業団　令和6年度", ["KARATE1プレミアリーグ カイロ2024　{第3位}", "全日本実業団西日本大会　男子個人形　{第3位}", "KARATE1プレミアリーグ カサブランカ2024　出場", "東海地区空手道選手権大会　男子個人形（三重県代表）　{優勝}", "全日本実業団空手道選手権大会　男子個人形　第5位", "全日本空手道選手権大会　男子個人形　第5位"]], ["実業団　令和7年度", ["全日本強化選手選考会　{合格}", "KARATE1プレミアリーグ エジプト（カイロ）大会　個人形　出場", "第47回空手道選手権大会　個人形　{優勝}", "全日本実業団空手道連盟 第5回西日本大会　個人形　{優勝}", "プレミアリーグ2025 モロッコ（ラバト）大会　個人形　第5位", "東海地区空手道選手権大会（三重県代表）　個人形　{優勝}", "第5回全日本実業団空手道選手権大会　個人形　{優勝}", "滋賀国民スポーツ大会 空手道2025　個人形　出場", "第53回全日本空手道選手権大会（全日本実業団代表）　個人形　第5位", "KARATE1シリーズA 2026 ジョージア（トビリシ大会）　個人形　{優勝}", "KARATE1プレミアリーグ イタリア（ローマ）大会　個人形　第5位", "三重県スポーツ賞　受賞", "倉敷市スポーツ奨励賞　受賞"]], ["実業団　令和8年度", ["西日本実業団大会　男子個人形　{優勝}", "東海地区空手道選手権大会（三重県代表）　個人形　{優勝}", "第60回和道会全国空手競技大会　{優勝}"]]]}};
+
+  const recFmt = s => E(s).replace(/\{([^}]*)\}/g, '<b>$1</b>');
+  function recHtml(id){
+    const r = RECORDS[id]; if(!r) return '';
+    const groups = r.g.map(g => {
+      let li = '';
+      g[1].forEach(it => { if(Array.isArray(it)) li += '</ul><h5>' + E(it[0]) + '</h5><ul>'; else li += '<li' + (/\{/.test(it) ? ' class="hl"' : '') + '>' + recFmt(it) + '</li>'; });
+      return '<div class="v9c-rg"><h4>' + E(g[0]) + '</h4><ul>' + li + '</ul></div>';
+    }).join('').replace(/<ul><\/ul>/g, '');
+    return '<p class="v9c-recmeta">' + E(r.meta) + '</p><div class="v9c-rec">' + groups + '</div>';
+  }
   function pageHtml(n){
     const ids = clipIds(n.id), d = DEF[n.id] || {};
     const first = n.given || n.nameText.split(' ')[0] || n.family;
@@ -10569,7 +10593,8 @@ body[data-view="staff"] #v9-cur{display:none}
       '<div class="v9c-live"><span class="t" style="grid-column:1/-1">' + E(tt('v9.nolive', {n:first})) + '</span></div>';
     const rel = H.vis('videos').filter(v => v.coach === n.id).slice(0, 14).map(v => { const em = H.embedFor(v.video), ok = H.unitPlayable(v); return '<button type="button" class="v9c-rv"' + (ok ? ' data-cms-play="video:' + E(v.id) + '"' : ' disabled') + '><i style="background-image:url(\'' + E((em && em.poster) || '') + '\')"></i><b>' + E(H.tx(v.title)) + '</b><span>' + E(v.dur || '') + '</span></button>'; }).join('');
     const others = allCoaches().filter(c => c.id !== n.id).map(c => { const o = norm(c); return '<button type="button" class="v9c-oth" data-coach="' + E(c.id) + '"><u class="' + o.corner + '">' + cornerWord(o) + '</u><b>' + E(o.family) + '</b></button>'; }).join('');
-    const sec = (no, key, body) => '<section class="v9c-sec"><div class="v9c-h"><i>' + no + '/06</i><h3>' + E(t(key)) + '</h3></div>' + body + '</section>';
+    const rec = recHtml(n.id), TOT = rec ? '07' : '06', sh = x => rec ? String(+x + 1).padStart(2, '0') : x;
+    const sec = (no, key, body) => '<section class="v9c-sec"><div class="v9c-h"><i>' + no + '/' + TOT + '</i><h3>' + E(t(key)) + '</h3></div>' + body + '</section>';
     return '<article class="v9c ' + n.corner + '" data-cid="' + E(n.id) + '">' +
       '<header class="v9c-hero"><div class="v9c-media">' + hero + '</div><i class="v9c-bar"></i><i class="v9c-slash"></i>' +
         (n.kanji ? '<div class="v9c-ghost" aria-hidden="true">' + E(n.kanji) + '</div>' : '') + (n.num ? '<div class="v9c-num" aria-hidden="true">' + E(n.num) + '</div>' : '') +
@@ -10579,11 +10604,11 @@ body[data-view="staff"] #v9-cur{display:none}
           '<div class="v9c-chips">' + n.chips.filter(Boolean).map(c => '<span>' + E(c) + '</span>').join('') + '</div>' + (n.tag ? '<p class="v9c-tag">' + E(n.tag) + '</p>' : '') + '</div>' +
         '<div class="v9c-ctas"><button type="button" class="v9-btn v9c-cta" data-go="s-video"><span>' + E(tt('v9.train', {n:first})) + '</span><span aria-hidden="true">→</span></button>' +
           (ids.length ? '<button type="button" class="v9-btn ghost" data-ry="' + ids[0] + '" data-ryset="' + ids.join(',') + '" data-rycoach="' + E(n.id) + '">' + E(t('v9.sound')) + '</button>' : '') + '</div>' +
-        '<span class="v9c-cue" aria-hidden="true">01/06 ' + E(t('v9.scroll')) + '</span></header>' +
+        '<span class="v9c-cue" aria-hidden="true">01/' + TOT + ' ' + E(t('v9.scroll')) + '</span></header>' +
       '<div class="v9c-stk" aria-hidden="true"><div><em>' + E(n.num) + '</em><b>' + E(n.family) + '</b><button type="button" class="v9-btn" data-go="s-video" tabindex="-1">' + E(tt('v9.train', {n:first})) + '</button></div></div>' +
-      sec('02', 'v9.s.sig', sig) + sec('03', 'v9.s.board', board) + sec('04', 'v9.s.mat', grid) +
+      sec('02', 'v9.s.sig', sig) + sec('03', 'v9.s.board', board) + (rec ? sec('04', 'v9.s.rec', rec) : '') + sec(sh('04'), 'v9.s.mat', grid) +
       '<section class="v9c-train"><h3>' + E(tt('v9.train', {n:first})) + '</h3><ul>' + learn + '</ul><div class="acts"><button type="button" class="v9-btn" data-go="s-live">' + E(t('v9.book')) + '</button><button type="button" class="v9-btn ghost" data-go="s-video">' + E(t('v9.course')) + '</button></div></section>' +
-      sec('05', 'v9.s.live', live) + sec('06', 'v9.s.rel', (rel ? '<div class="v9c-rail">' + rel + '</div>' : '<div class="v9c-empty">' + E(t('v9.norel')) + '</div>') + '<div class="v9c-others">' + others + '</div>') +
+      sec(sh('05'), 'v9.s.live', live) + sec(sh('06'), 'v9.s.rel', (rel ? '<div class="v9c-rail">' + rel + '</div>' : '<div class="v9c-empty">' + E(t('v9.norel')) + '</div>') + '<div class="v9c-others">' + others + '</div>') +
       '</article>';
   }
   let heroIO = null, parRaf = 0, heroVis = null;
