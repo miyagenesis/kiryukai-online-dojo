@@ -6717,11 +6717,11 @@ body[data-view="staff"] .st-prev .tc-card, body[data-view="staff"] .st-prev .vca
 /* ===== v18 終幕: 空手道（ゴースト）の前面に『亀龍会』が派手に登場 ===== */
 .op-m.op-full .op-logo .mk{width:min(90vw,440px)}
 @keyframes opSlam{0%{opacity:0;transform:scale(2.7);filter:blur(18px) drop-shadow(0 0 0 rgba(240,207,134,0))}16%{opacity:1;transform:scale(.9);filter:blur(0) drop-shadow(0 0 40px rgba(240,207,134,.95))}28%{transform:scale(1.07)}42%{transform:scale(.99)}60%,100%{opacity:1;transform:scale(1);filter:blur(0)}}
-@keyframes opGoldHalo{0%{filter:drop-shadow(0 0 0 rgba(240,207,134,0))}20%{filter:drop-shadow(0 0 46px rgba(240,207,134,.95)) drop-shadow(0 6px 30px rgba(0,0,0,.8))}100%{filter:drop-shadow(0 0 16px rgba(240,207,134,.38)) drop-shadow(0 6px 30px rgba(0,0,0,.8))}}
+@keyframes opGoldHalo{0%{filter:drop-shadow(0 0 0 rgba(240,207,134,0))}20%{filter:drop-shadow(0 0 70px rgba(255,226,140,1)) drop-shadow(0 0 24px rgba(255,200,90,.95)) drop-shadow(0 6px 30px rgba(0,0,0,.8))}100%{filter:drop-shadow(0 0 34px rgba(255,214,120,.7)) drop-shadow(0 0 10px rgba(255,200,90,.55)) drop-shadow(0 6px 30px rgba(0,0,0,.8))}}
 .op-fin{inset:0;z-index:8;pointer-events:none;overflow:hidden}
 .op-fin>i{position:absolute;left:50%;top:50%;pointer-events:none;opacity:0}
-.op-fin .op-glow{width:120vmax;height:120vmax;margin:-60vmax 0 0 -60vmax;background:radial-gradient(circle,rgba(240,207,134,.78) 0,rgba(214,150,52,.34) 18%,rgba(200,32,28,.14) 34%,rgba(0,0,0,0) 56%)}
-.op-fin .op-rays{width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;background:repeating-conic-gradient(from 0deg,rgba(240,207,134,.5) 0 2.2deg,rgba(240,207,134,0) 2.2deg 11.25deg);-webkit-mask-image:radial-gradient(circle,#000 0,rgba(0,0,0,.7) 14%,rgba(0,0,0,0) 40%);mask-image:radial-gradient(circle,#000 0,rgba(0,0,0,.7) 14%,rgba(0,0,0,0) 40%)}
+.op-fin .op-glow{width:120vmax;height:120vmax;margin:-60vmax 0 0 -60vmax;background:radial-gradient(circle,rgba(255,236,170,.98) 0,rgba(240,190,80,.62) 16%,rgba(214,110,40,.34) 32%,rgba(200,32,28,.2) 46%,rgba(0,0,0,0) 66%)}
+.op-fin .op-rays{width:170vmax;height:170vmax;margin:-85vmax 0 0 -85vmax;background:repeating-conic-gradient(from 0deg,rgba(255,226,140,.95) 0 3deg,rgba(255,226,140,0) 3deg 9deg);-webkit-mask-image:radial-gradient(circle,#000 0,rgba(0,0,0,.9) 24%,rgba(0,0,0,.45) 42%,rgba(0,0,0,0) 62%);mask-image:radial-gradient(circle,#000 0,rgba(0,0,0,.9) 24%,rgba(0,0,0,.45) 42%,rgba(0,0,0,0) 62%)}
 .op-fin .op-splat{width:min(120vw,1100px);height:min(70vw,640px);margin:calc(min(70vw,640px) / -2) 0 0 calc(min(120vw,1100px) / -2);background:radial-gradient(ellipse,#050404 0,#050404 34%,rgba(5,4,4,.82) 48%,rgba(5,4,4,0) 68%);filter:url(#brandRough)}
 .op-fin .op-ring{width:min(30vmin,260px);height:min(30vmin,260px);margin:calc(min(30vmin,260px) / -2) 0 0 calc(min(30vmin,260px) / -2);border-radius:50%;border:3px solid rgba(240,207,134,.9);box-shadow:0 0 30px rgba(240,207,134,.6),inset 0 0 24px rgba(240,207,134,.4)}
 .op-fin .op-ring.r2{border-width:2px;border-color:rgba(244,237,224,.8)}
@@ -6730,10 +6730,13 @@ body[data-view="staff"] .st-prev .tc-card, body[data-view="staff"] .st-prev .vca
 .op-full.op-logo-on .op-fin .op-splat{animation:opFinSplat .9s cubic-bezier(.1,.9,.2,1) both}
 .op-full.op-logo-on .op-fin .op-ring{animation:opFinRing 1s cubic-bezier(.1,.8,.2,1) both}
 .op-full.op-logo-on .op-fin .op-ring.r2{animation-delay:.12s;animation-duration:1.2s}
-@keyframes opFinGlow{0%{opacity:0;transform:scale(.3)}12%{opacity:.85;transform:scale(.8)}100%{opacity:.2;transform:scale(1.1)}}
-@keyframes opFinRays{0%{opacity:0;transform:scale(.4) rotate(-12deg)}14%{opacity:.9}100%{opacity:.34;transform:scale(1.15) rotate(10deg)}}
+@keyframes opFinGlow{0%{opacity:0;transform:scale(.3)}10%{opacity:1;transform:scale(.8)}45%{opacity:.7;transform:scale(1)}100%{opacity:.42;transform:scale(1.12)}}
+@keyframes opFinRays{0%{opacity:0;transform:scale(.4) rotate(-12deg)}12%{opacity:1}55%{opacity:.82}100%{opacity:.6;transform:scale(1.2) rotate(14deg)}}
+.op-fin::after{content:'';position:absolute;inset:0;background:#fff8e2;opacity:0;mix-blend-mode:screen}
+.op-full.op-logo-on .op-fin::after{animation:opFinFlash .5s ease-out both}
+@keyframes opFinFlash{0%{opacity:.8}100%{opacity:0}}
 @keyframes opFinSplat{0%{opacity:0;transform:scale(.2)}18%{opacity:.95;transform:scale(1)}100%{opacity:.75;transform:scale(1.12)}}
-@keyframes opFinRing{0%{opacity:.95;transform:scale(.2)}100%{opacity:0;transform:scale(8)}}
+@keyframes opFinRing{0%{opacity:1;transform:scale(.2)}100%{opacity:0;transform:scale(11)}}
 /* 短い画面揺れ（約 0.5 秒・小さく。reduced-motion では演出自体が lite = 動きなし） */
 .op-full.op-logo-on>.op-kdo,.op-full.op-logo-on>.op-logo,.op-full.op-logo-on>.op-fin{animation:opQuake .55s cubic-bezier(.3,.7,.3,1) both}
 @keyframes opQuake{0%{translate:0 0}10%{translate:-11px 7px}22%{translate:9px -8px}36%{translate:-6px 5px}52%{translate:4px -3px}72%{translate:-2px 1px}100%{translate:0 0}}
