@@ -7321,7 +7321,7 @@ body[data-view="staff"] .st-prev .tc-card, body[data-view="staff"] .st-prev .vca
     if (/opfull=1/.test(o.hash || '')) return 'full';          // QA: 回線判定に関係なくフル版
     if (o.lite || /oplite=1/.test(o.hash || '')) return 'lite';
     if (/opshort=1/.test(o.hash || '')) return 'repeat';
-    return o.seen ? 'repeat' : 'full';
+    return 'full';   // v22: 同じセッションの 2 回目も常にフル版（短縮版は #opshort=1 のみ）。ログインのたびに「最初のオープニング」を見せる
   }
 
   /** v14: ログイン画面の「オープニング: スキップ」（localStorage kry.opskip='1'）。QA の #opening=1 / #opfull=1 は常に再生 */
@@ -7942,7 +7942,7 @@ body[data-view="staff"] .st-prev .tc-card, body[data-view="staff"] .st-prev .vca
     S.after = after || null; S.opts = opts || null; S.opened = false; S.blocked = false; S.cut = -1; S.runId = (S.runId || 0) + 1;
     if (D.embed) { S.state = 'gone'; openApp(); finish(); return; }
     var h = HASH(), seen = sstore('kry.opened') === '1';
-    if (wantSkip(lstore('kry.opskip'), h)) { S.state = 'gone'; S.mode = 'skip'; openApp(); finish(); return; }   // v14: ログイン画面で「スキップ」を選んだ人
+    if (wantSkip(lstore('kry.opskip2'), h)) { S.state = 'gone'; S.mode = 'skip'; openApp(); finish(); return; }   // v14: ログイン画面で「スキップ」を選んだ人
     S.seenEver = lstore('kry.op12') === '1';
     S.mode = pickMode({ lite: lite(), reduced: reduced(), hash: h, seen: seen });
     S.budget = videoBudget(root.innerWidth || 1280, root.innerHeight || 800);
@@ -7988,7 +7988,7 @@ body[data-view="staff"] .st-prev .tc-card, body[data-view="staff"] .st-prev .vca
   root.KryOpening = {
     init: init, play: play, relang: relang, skip: function () { if (S.state === 'running') leave(true); },
     leave: leave, state: function () { return S.state; },
-    skipPref: function (v) { if (v === undefined) return lstore('kry.opskip') === '1'; lstore('kry.opskip', v ? '1' : '0'); return !!v; }, mode: function () { return S.mode; }, TL: TL, TL_REPEAT: TL_REPEAT, schedule: bgmSchedule,
+    skipPref: function (v) { if (v === undefined) return lstore('kry.opskip2') === '1'; lstore('kry.opskip2', v ? '1' : '0'); return !!v; }, mode: function () { return S.mode; }, TL: TL, TL_REPEAT: TL_REPEAT, schedule: bgmSchedule,
     _bgm: createBgm, _from: scheduleFrom
   };
 })(typeof window !== 'undefined' ? window : globalThis);
