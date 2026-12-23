@@ -2880,7 +2880,7 @@ body[data-view="staff"] #slash,body[data-view="staff"] #kiai,body[data-view="sta
   // v22: 上端に大会看板が写る 2 枚は、オープニングでは枠を少し広げて（cover が幅に合う）下寄せにし、上の看板を切り落とす
   const TOPCUT = {py3:1.09};
   Object.keys(PH).forEach(k=>{ OB[k] = {poster:PH[k].u, photo:1, ar:+(PH[k].ar*(TOPCUT[k]||1)).toFixed(3), fx:PH[k].fx, fy:TOPCUT[k] ? 100 : 28}; });
-  window.KRY22 = { PH:PH, card:{funada:'pf3', yamauchi:'py4', toyoda:'pt3'}, gal:function(who){ return Object.keys(PH).filter(k=>PH[k].who===who).map(k=>Object.assign({id:k}, PH[k])); }, hero:{funada:'pf2', yamauchi:'py4', toyoda:'pt3'} };
+  window.KRY22 = { PH:PH, card:{funada:'pf3', yamauchi:'py4', toyoda:'pt3'}, gal:function(who){ var all=Object.keys(PH).filter(k=>PH[k].who===who), hid=window.KRY22&&window.KRY22.hero&&window.KRY22.hero[who], rest=all.filter(k=>k!==hid); if(rest.length<3) rest=all; return rest.map(k=>Object.assign({id:k}, PH[k])); }, hero:{funada:'pf2', yamauchi:'py4', toyoda:'pt3'} };
   window.KRY13 = (function(){
     const IDS = ['yamauchi','funada','toyoda'];
     const INFO = {yamauchi:{disc:'kumite', nk:'hc.yam.name', fb:'Kentaro Yamauchi', ath:[0,1]},
@@ -11750,6 +11750,9 @@ body[data-view="staff"] .v17r{content-visibility:visible}
 </style>
 
 <style id="v25-css">
+/* v25d: sample durations and under-review notes hidden */
+.vthumb .dur{display:none!important}
+.v22-note.v22-trial,.v22-note[data-i18n-html="v22.premiere"]{display:none!important}
 /* v25 WAFU */
 /* ===== v25「一枚の墨の舞台に、朱の一筆」（2026-12-22）。このブロックを外すと見た目は v24 に戻る。裁定: design/DESIGN-v25.md ===== */
 :root,:root:not([data-theme="light"]),:root[data-theme="dark"],:root[data-theme="light"]{
